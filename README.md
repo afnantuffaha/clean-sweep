@@ -1,3 +1,7 @@
+## Project Overview
+
+CleanSweep is a full-stack gamified waste management platform that connects waste reporters with collectors through an AI-powered verification system. Users report waste locations with photos, collectors claim and complete collection tasks, and Gemini AI validates completion by comparing before/after images. Both parties earn points for their eco-conscious actions, creating a self-sustaining ecosystem that incentivizes environmental stewardship.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
